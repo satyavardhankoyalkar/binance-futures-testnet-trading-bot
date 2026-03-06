@@ -1,0 +1,46 @@
+2026-03-06 21:28:48,928 - INFO - Placing order | symbol=BTCUSDT side=BUY type=MARKET quantity=0.01 price=None
+2026-03-06 21:28:49,593 - ERROR - Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-06 21:33:55,012 - INFO - Placing order | symbol=BTCUSDT side=BUY type=MARKET quantity=0.01 price=None
+2026-03-06 21:33:55,673 - ERROR - Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-06 21:36:54,653 - INFO - Placing order | symbol=BTCUSDT side=BUY type=MARKET quantity=0.01 price=None
+2026-03-06 21:36:55,137 - ERROR - Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-06 21:39:44,719 - INFO - Placing order | symbol=BTCUSDT side=BUY type=MARKET quantity=0.01 price=None
+2026-03-06 21:39:45,689 - ERROR - Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-06 21:42:43,294 - INFO - Placing order | symbol=BTCUSDT side=BUY type=MARKET quantity=0.01 price=None
+2026-03-06 21:42:43,846 - ERROR - Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-06 21:43:21,854 - INFO - Placing order | symbol=BTCUSDT side=BUY type=MARKET quantity=0.01 price=None
+2026-03-06 21:43:22,354 - ERROR - Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-06 21:52:27,033 - INFO - Placing order | symbol=BTCUSDT side=BUY type=MARKET quantity=0.01 price=None
+2026-03-06 21:52:27,789 - ERROR - Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-06 21:55:02,190 - INFO - Placing order | symbol=BTCUSDT side=BUY type=MARKET quantity=0.01 price=None
+2026-03-06 21:55:03,526 - ERROR - Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-03-06 22:01:51,552 - INFO - Placing order | symbol=BTCUSDT side=BUY type=MARKET quantity=0.01 price=None
+2026-03-06 22:01:52,314 - ERROR - Order failed: APIError(code=0): Invalid JSON error message from Binance: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+
+2026-03-06 22:06:26,483 - INFO - Placing order | symbol=BTCUSDT side=BUY type=MARKET quantity=0.01 price=None
+2026-03-06 22:06:27,317 - ERROR - Order failed: APIError(code=0): Invalid JSON error message from Binance: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+<!-- a padding to disable MSIE and Chrome friendly error page -->
+
+2026-03-06 22:22:07,370 - INFO - Placing order | symbol=BTCUSDT side=BUY type=MARKET quantity=0.01 price=None
+2026-03-06 22:22:07,510 - ERROR - Order failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
